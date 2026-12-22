@@ -95,13 +95,13 @@ Blue Box
 Tougen Anki
 Tokyo Revengers
 Chitose Is in the Ramune Bottle
+Super Psychic Policeman Chojo
 Magical Explorer
 The Cold Sato-san is Only Sweet to Me
 The Iceblade Sorcerer Shall Rule the World
 The Exiled Heavy Knight Knows How to Game the System
 The Detective Is Already Dead
 Firefly Wedding
-Super Psychic Policeman Chojo
 The Apothecary Diaries
 The Ramparts of Ice
 So What's Wrong with Getting Reborn as a Goblin
