@@ -109,8 +109,6 @@ As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World
 Ao Ashi
 Mission Yozakura Family
 Ranma
-I'm Dating a Dark Summoner
-My Girlfriend's Friend
 Ghost Meets Gal
 PSYREN
 Reborn as a Space Mercenary I Woke Up Piloting the Strongest Starship
