@@ -116,6 +116,7 @@ Romelia War Chronicle
 Eren the Southpaw
 Hotel Inhumans
 Ace of Diamond
+Even the Student Council Has Its Holes
 A Wild Last Boss Appeared!
 Please Excuse My Younger Brothers
 A Returner's Magic Should Be Special
