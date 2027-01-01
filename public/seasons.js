@@ -157,7 +157,11 @@ Vertex Force
 Welsh & Shedar
 With Vengeance, Sincerely, Your Broken Saintess
 
-
-
+2027, Winter:
+Spirit Circle
+THE FINAL-BOSS PRINCE IS SOMEHOW OBSESSED WITH THE CHUBBY VILLAINESS REINCARNATED ME
+The Fledgling Demon Lord's Starter Shop
+Star Gate
+The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend
 
 `
